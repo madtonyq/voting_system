@@ -44,4 +44,5 @@ void candidate::set_candage(const int& age){
 void candidate::set_candvotecoutnt(const int& votecount){
     this->candidate_votecount_; 
 }
-    
+void candidate::incrementVoteCount() { 
+    this->candidate_votecount_++; }

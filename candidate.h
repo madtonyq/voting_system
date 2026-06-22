@@ -27,5 +27,5 @@ class candidate {
     void set_candgender(const std::string& gender); 
     void set_candage(const int& age); 
     void set_candvotecoutnt(const int& votecount); 
-    
+    void incrementVoteCount();
 }; 
